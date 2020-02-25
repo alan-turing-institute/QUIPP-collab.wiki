@@ -4,11 +4,11 @@
 Quantifying Utility and Preserving Privacy in Synthetic Data Sets (QUIPP)
 
 ## Organisers
-Dr Martin O'Reilly (The Alan Turing Institute)
-Dr Alison Heppenstall (University of Leeds)
-Dr Nik Lomax (University of Leeds)
-Dr Nick Malleson (University of Leeds)
-Dr Sebastian Vollmer (The Alan Turing Institute, University of Warwick)
+- Dr Martin O'Reilly (The Alan Turing Institute)
+- Dr Alison Heppenstall (University of Leeds)
+- Dr Nik Lomax (University of Leeds)
+- Dr Nick Malleson (University of Leeds)
+- Dr Sebastian Vollmer (The Alan Turing Institute, University of Warwick)
 
 ## Details
 
@@ -74,11 +74,11 @@ Achievements/project milestones reached since project started, with month/year
 #### Participating researchers
 > - Please include titles and affiliations for all participants
 
-Dr Oliver Strickson (The Alan Turing Institute)
-Dr Luise Bowler (The Alan Turing Institute)
-Dr Kasra Hosseini (The Alan Turing Institute)
-Dr Camila Rangel Smith (The Alan Turing Institute)
-Dr Grigorios Mingas (The Alan Turing Institute)
+- Dr Oliver Strickson (The Alan Turing Institute)
+- Dr Luise Bowler (The Alan Turing Institute)
+- Dr Kasra Hosseini (The Alan Turing Institute)
+- Dr Camila Rangel Smith (The Alan Turing Institute)
+- Dr Grigorios Mingas (The Alan Turing Institute)
 
 #### Collaborating organisations/universities
 
