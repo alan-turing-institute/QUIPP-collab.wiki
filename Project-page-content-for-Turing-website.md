@@ -84,8 +84,8 @@ Achievements/project milestones reached since project started, with month/year
 
 > - Please include their roles as part of the project, e.g. funder, collaborator, data supplier etc
 
-University of Leed (Collaborator)
-University of Warwick (Collaborator)
+- University of Leeds (Collaborator)
+- University of Warwick (Collaborator)
 
 ### Additional content
 
